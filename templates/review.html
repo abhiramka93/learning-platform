@@ -1,4 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews</title>
+</head>
+<body>
+    <h1>Student Reviews</h1>
+    {%for review in reviews%}
+    <div class="Review-Card" style="border: 1px solid black;padding: 10px;margin: 10px;">
+        <p>{{review.student_name}}</p>
+        <img src="{{review.avatar}}" alt="Avatar" width="50">
+        <p>{{review.course}}</p>
+        <p>{{review.rating}}</p>
+        <p>{{review.review_text}}</p>
+    </div>
+    {%endfor%}
+</body>
 </html>
